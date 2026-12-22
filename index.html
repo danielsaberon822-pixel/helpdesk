@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Help Desk</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="logo" src="static/snsulogo.png" alt="School logo">
+    <h1>Student Help Desk</h1>
+    <p>Ask about registration, payments, grades and school rules.</p>
+  </header>
+  <div class="card">
+    <div id="log" aria-live="polite"></div>
+    <form id="f">
+      <input id="q" placeholder="Type your question" autocomplete="off" maxlength="500" aria-label="Your question">
+      <button>Send</button>
+    </form>
+  </div>
+</div>
+<script src="/static/script.js"></script>
+</body>
+</html>
